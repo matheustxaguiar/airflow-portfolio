@@ -1,0 +1,89 @@
+[2m2026-03-14T13:07:25.325532Z[0m [[32m[1minfo     [0m] [1mStarting the scheduler        [0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:1102[0m
+[2m2026-03-14T13:07:25.444424Z[0m [[32m[1minfo     [0m] [1mAdopting or resetting orphaned tasks for active dag runs[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:2379[0m
+[2m2026-03-14T13:12:25.479010Z[0m [[32m[1minfo     [0m] [1mAdopting or resetting orphaned tasks for active dag runs[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:2379[0m
+[2m2026-03-14T13:17:25.492159Z[0m [[32m[1minfo     [0m] [1mAdopting or resetting orphaned tasks for active dag runs[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:2379[0m
+[2m2026-03-14T13:22:25.532961Z[0m [[32m[1minfo     [0m] [1mAdopting or resetting orphaned tasks for active dag runs[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:2379[0m
+[2m2026-03-14T13:23:03.037573Z[0m [[31m[1merror    [0m] [1mException when executing SchedulerJob._run_scheduler_loop[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:1130[0m
+Traceback (most recent call last):
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1126, in _execute
+    self._run_scheduler_loop()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1424, in _run_scheduler_loop
+    executor.heartbeat()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 257, in heartbeat
+    self.sync()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 241, in sync
+    self._read_results()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 246, in _read_results
+    key, state, exc = self.result_queue.get()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 387, in get
+    res = self._reader.recv_bytes()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+[2m2026-03-14T13:23:03.054905Z[0m [[32m[1minfo     [0m] [1mShutting down LocalExecutor; waiting for running tasks to finish.  Signal again if you don't want to wait.[0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:252[0m
+[2m2026-03-14T13:23:03.738753Z[0m [[31m[1merror    [0m] [1mException when executing Executor.end on LocalExecutor(parallelism=32)[0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:1137[0m
+Traceback (most recent call last):
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1126, in _execute
+    self._run_scheduler_loop()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1424, in _run_scheduler_loop
+    executor.heartbeat()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 257, in heartbeat
+    self.sync()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 241, in sync
+    self._read_results()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 246, in _read_results
+    key, state, exc = self.result_queue.get()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 387, in get
+    res = self._reader.recv_bytes()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1135, in _execute
+    executor.end()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 271, in end
+    self._read_results()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 246, in _read_results
+    key, state, exc = self.result_queue.get()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 387, in get
+    res = self._reader.recv_bytes()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+[2m2026-03-14T13:23:03.741762Z[0m [[32m[1minfo     [0m] [1mExited execute loop           [0m [[0m[1m[34mairflow.jobs.scheduler_job_runner.SchedulerJobRunner[0m][0m [36mloc[0m=[35mscheduler_job_runner.py:1142[0m

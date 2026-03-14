@@ -1,0 +1,120 @@
+[2m2026-03-14T13:07:25.296005Z[0m [[33m[1mwarning  [0m] [1mCould not import pandas. Holidays will not be considered.[0m [[0m[1m[34mairflow.example_dags.plugins.workday[0m][0m [36mloc[0m=[35mworkday.py:41[0m
+[2m2026-03-14T13:07:25.314891Z[0m [[32m[1minfo     [0m] [1mStarting log server on http://[::]:8793[0m [[0m[1m[34mairflow.utils.serve_logs.core[0m][0m [36mloc[0m=[35mcore.py:50[0m
+[2m2026-03-14T13:07:25.330677Z[0m [[32m[1minfo     [0m] [1mLoaded executor: :LocalExecutor:[0m [[0m[1m[34mairflow.executors.executor_loader[0m][0m [36mloc[0m=[35mexecutor_loader.py:281[0m
+[2m2026-03-14T13:07:25.341463Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2876   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.347209Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2877   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.350821Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2878   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.356019Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2879   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.360400Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2880   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.361332Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2881   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.367773Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2882   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.369515Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2883   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.371618Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2884   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.375313Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2885   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+WARNING:  ASGI app factory detected. Using it, but please consider setting the --factory flag explicitly.
+[2m2026-03-14T13:07:25.379936Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2886   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+INFO:     Started server process [2874]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+[2m2026-03-14T13:07:25.382139Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2887   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+INFO:     Uvicorn running on http://:8793 (Press CTRL+C to quit)
+[2m2026-03-14T13:07:25.385711Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2888   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.388776Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2893   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.392394Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2894   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.395446Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2895   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.399043Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2896   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.402378Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2897   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.405006Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2898   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.408667Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2899   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.411284Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2900   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.415375Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2901   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.417976Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2902   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.421596Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2903   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.425076Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2904   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.428187Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2905   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.431035Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2906   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.434772Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2907   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.437640Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2908   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.441518Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2909   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.444450Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2910   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+[2m2026-03-14T13:07:25.446865Z[0m [[32m[1minfo     [0m] [1mWorker starting up pid=2911   [0m [[0m[1m[34mairflow.executors.local_executor.LocalExecutor[0m][0m [36mloc[0m=[35mlocal_executor.py:65[0m
+Traceback (most recent call last):
+  File "/home/matheus/airflow_workspace/airflow_env/bin/airflow", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/__main__.py", line 55, in main
+    args.func(args)
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/cli/cli_config.py", line 49, in command
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/utils/cli.py", line 114, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/utils/providers_configuration_loader.py", line 54, in wrapped_function
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py", line 52, in scheduler
+    run_command_with_daemon_option(
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/cli/commands/daemon_utils.py", line 81, in run_command_with_daemon_option
+    callback()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py", line 55, in <lambda>
+    callback=lambda: _run_scheduler_job(args),
+                     ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/cli/commands/scheduler_command.py", line 43, in _run_scheduler_job
+    run_job(job=job_runner.job, execute_callable=job_runner._execute)
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/utils/session.py", line 100, in wrapper
+    return func(*args, session=session, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/job.py", line 368, in run_job
+    return execute_job(job, execute_callable=execute_callable)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/job.py", line 397, in execute_job
+    ret = execute_callable()
+          ^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1126, in _execute
+    self._run_scheduler_loop()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/jobs/scheduler_job_runner.py", line 1424, in _run_scheduler_loop
+    executor.heartbeat()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/traces/tracer.py", line 58, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/base_executor.py", line 257, in heartbeat
+    self.sync()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 241, in sync
+    self._read_results()
+  File "/home/matheus/airflow_workspace/airflow_env/lib/python3.12/site-packages/airflow/executors/local_executor.py", line 246, in _read_results
+    key, state, exc = self.result_queue.get()
+                      ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 387, in get
+    res = self._reader.recv_bytes()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 9] Bad file descriptor
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2874]
+Terminating on signal 15
+Exception ignored in: <function _ConnectionBase.__del__ at 0x74ab1853f420>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 133, in __del__
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 377, in _close
+OSError: [Errno 9] Bad file descriptor
+Exception ignored in: <function _ConnectionBase.__del__ at 0x74ab1853f420>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 133, in __del__
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 377, in _close
+OSError: [Errno 9] Bad file descriptor
+Exception ignored in: <function _ConnectionBase.__del__ at 0x74ab1853f420>
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 133, in __del__
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 377, in _close
+OSError: [Errno 9] Bad file descriptor

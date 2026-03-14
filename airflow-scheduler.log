@@ -1,0 +1,39 @@
+2026-03-14 10:07:02,520 WARNING - Could not import pandas. Holidays will not be considered.
+2026-03-14 10:07:02,576 INFO - Starting log server on http://[::]:8793
+2026-03-14 10:07:19,583 WARNING - Could not import pandas. Holidays will not be considered.
+2026-03-14 10:07:19,601 INFO - Starting log server on http://[::]:8793
+2026-03-14 10:07:25,295 WARNING - Could not import pandas. Holidays will not be considered.
+2026-03-14 10:07:25,314 INFO - Starting log server on http://[::]:8793
+2026-03-14 10:07:25,328 INFO - Loaded executor: :LocalExecutor:
+2026-03-14 10:07:25,340 INFO - Worker starting up pid=2876
+2026-03-14 10:07:25,345 INFO - Worker starting up pid=2877
+2026-03-14 10:07:25,348 INFO - Worker starting up pid=2878
+2026-03-14 10:07:25,353 INFO - Worker starting up pid=2879
+2026-03-14 10:07:25,358 INFO - Worker starting up pid=2880
+2026-03-14 10:07:25,359 INFO - Worker starting up pid=2881
+2026-03-14 10:07:25,365 INFO - Worker starting up pid=2882
+2026-03-14 10:07:25,367 INFO - Worker starting up pid=2883
+2026-03-14 10:07:25,369 INFO - Worker starting up pid=2884
+2026-03-14 10:07:25,373 INFO - Worker starting up pid=2885
+2026-03-14 10:07:25,377 INFO - Worker starting up pid=2886
+2026-03-14 10:07:25,380 INFO - Worker starting up pid=2887
+2026-03-14 10:07:25,384 INFO - Worker starting up pid=2888
+2026-03-14 10:07:25,387 INFO - Worker starting up pid=2893
+2026-03-14 10:07:25,390 INFO - Worker starting up pid=2894
+2026-03-14 10:07:25,393 INFO - Worker starting up pid=2895
+2026-03-14 10:07:25,397 INFO - Worker starting up pid=2896
+2026-03-14 10:07:25,400 INFO - Worker starting up pid=2897
+2026-03-14 10:07:25,403 INFO - Worker starting up pid=2898
+2026-03-14 10:07:25,406 INFO - Worker starting up pid=2899
+2026-03-14 10:07:25,409 INFO - Worker starting up pid=2900
+2026-03-14 10:07:25,413 INFO - Worker starting up pid=2901
+2026-03-14 10:07:25,416 INFO - Worker starting up pid=2902
+2026-03-14 10:07:25,419 INFO - Worker starting up pid=2903
+2026-03-14 10:07:25,423 INFO - Worker starting up pid=2904
+2026-03-14 10:07:25,426 INFO - Worker starting up pid=2905
+2026-03-14 10:07:25,429 INFO - Worker starting up pid=2906
+2026-03-14 10:07:25,433 INFO - Worker starting up pid=2907
+2026-03-14 10:07:25,436 INFO - Worker starting up pid=2908
+2026-03-14 10:07:25,440 INFO - Worker starting up pid=2909
+2026-03-14 10:07:25,443 INFO - Worker starting up pid=2910
+2026-03-14 10:07:25,445 INFO - Worker starting up pid=2911

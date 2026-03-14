@@ -1,0 +1,18 @@
+# Banco de dados e arquivos gerados pelo Airflow
+airflow.db
+airflow.cfg
+webserver_config.py
+*.json.generated
+*.pid
+
+# Logs
+logs/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos sensíveis
+.env
+*.env
